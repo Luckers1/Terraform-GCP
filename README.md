@@ -53,7 +53,7 @@ gcloud services enable compute.googleapis.com \
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/Terraform-GCP.git
+git clone https://github.com/Luckers1/Terraform-GCP.git
 cd Terraform-GCP
 ```
 
