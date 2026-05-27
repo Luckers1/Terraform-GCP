@@ -1,0 +1,16 @@
+---
+- name: Atualiza lista de pacotes
+  apt:
+    update_cache: yes
+    cache_valid_time: 3600
+
+- name: Instala pacotes essenciais
+  apt:
+    name: [git, curl, wget, htop, unzip, python3-pip]
+    state: present
+
+- name: Instala Google Cloud CLI (gcloud)
+  shell: |
+    curl -sSL https://sdk.cloud.google.com | bash -s -- --disable-prompts --install-dir=/usr/local/
+  args:
+    creates: /usr/local/google-cloud-sdk/bin/gcloud

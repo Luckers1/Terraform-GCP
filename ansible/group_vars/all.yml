@@ -1,0 +1,5 @@
+---
+usuario: devops
+mensagem_boas_vindas: "Compute Engine configurada via Ansible — GCP Homelab DevOps!"
+gcs_bucket_name: "homelab-assets-devops-gcp"
+gcp_project_id: "seu-project-id-gcp"

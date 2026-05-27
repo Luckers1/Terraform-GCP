@@ -1,0 +1,16 @@
+# Copie este arquivo para terraform.tfvars e preencha com seus valores reais
+# cp terraform.tfvars.example terraform.tfvars
+#
+# ATENÇÃO: terraform.tfvars está no .gitignore — nunca commitar com dados reais.
+
+project_id          = "seu-project-id-gcp"        # Ex: meu-projeto-123456
+region              = "us-central1"
+zone                = "us-central1-a"
+instance_name       = "vm-devops-lab"
+machine_type        = "e2-micro"
+ssh_user            = "devops"
+ssh_public_key_path = "~/.ssh/id_rsa.pub"
+gcs_bucket_name     = "homelab-assets-seu-nome-unico"  # deve ser globalmente único
+db_name             = "homelabdb"
+db_username         = "dbadmin"
+db_password         = "SuaSenhaSegura123!"             # use uma senha forte

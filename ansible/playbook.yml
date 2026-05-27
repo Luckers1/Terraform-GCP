@@ -1,0 +1,16 @@
+---
+- name: Configuração do Compute Engine — Homelab DevOps GCP
+  hosts: all
+  become: true
+
+  roles:
+    - common
+    - docker
+    - nginx
+    - gcs_notify
+
+  tasks:
+    - name: Registro final de configuração
+      copy:
+        dest: "/home/{{ usuario }}/setup_complete.txt"
+        content: "Setup GCP finalizado em {{ ansible_date_time.date }}"

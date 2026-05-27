@@ -1,0 +1,16 @@
+---
+- name: Cria arquivo de log local
+  copy:
+    dest: "/home/{{ usuario }}/deploy.log"
+    content: |
+      deploy_host={{ ansible_hostname }}
+      deploy_date={{ ansible_date_time.iso8601 }}
+      cloud=gcp
+      project={{ gcp_project_id }}
+      configured_by=ansible
+
+- name: Envia log de deploy para o Cloud Storage
+  command: >
+    gsutil cp /home/{{ usuario }}/deploy.log
+    gs://{{ gcs_bucket_name }}/logs/{{ ansible_hostname }}-deploy.log
+  ignore_errors: yes

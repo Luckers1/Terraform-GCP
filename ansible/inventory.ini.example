@@ -1,0 +1,8 @@
+# Copie este arquivo para inventory.ini e substitua pelos valores reais
+# cp ansible/inventory.ini.example ansible/inventory.ini
+#
+# ATENÇÃO: inventory.ini está no .gitignore — nunca commitar com IPs reais.
+# O IP externo da VM é exibido no output do terraform apply.
+
+[webservers]
+vm-devops-lab ansible_host=<IP_EXTERNO_VM> ansible_user=devops ansible_ssh_private_key_file=~/.ssh/id_rsa
